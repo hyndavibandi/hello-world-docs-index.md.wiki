@@ -1,0 +1,9 @@
+Welcome to the hello-world-docs-index.md wiki!
+Hello 
+
+The main purpose of this software is to provide tailorshop services through online.
+the softwares used in this project are
+html/css
+php
+mysql
+javascript 
